@@ -1,4 +1,4 @@
-const CACHE_NAME = 'love-frequency-v3';
+const CACHE_NAME = 'love-frequency-v4';
 const urlsToCache = [
   './',
   './index.html',
