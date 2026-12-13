@@ -1,4 +1,4 @@
-const CACHE_NAME = 'love-frequency-v4-bridge225';
+const CACHE_NAME = 'love-frequency-v4-bridge225-storycard';
 const urlsToCache = [
   './',
   './index.html',
