@@ -124,7 +124,7 @@
     "faq3Q": "Are my quiz responses or results stored on external servers?",
     "faq3A": "Never. The quiz logic and tone generation via the HTML5 Web Audio API execute 100% locally in your web browser. None of your answers or results are transmitted, recorded, or shared.",
     "reviewDate": "Editorial Review: November 2026",
-    "reviewTeam": "DopaBrain Psychoacoustics & Relational Psychology Series"
+    "reviewTeam": "DopaBrain editorial"
   },
   "game": {
     "back": "DopaBrain Home"

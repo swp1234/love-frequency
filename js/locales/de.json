@@ -120,7 +120,7 @@
     "faq3Q": "Werden meine Antworten oder Klangeinstellungen gespeichert?",
     "faq3A": "Niemals. Tonerzeugung (Web Audio API) und Auswertung erfolgen zu 100 % lokal in Ihrem Browser.",
     "reviewDate": "Redaktionelle Prüfung: November 2026",
-    "reviewTeam": "DopaBrain Psychoakustik & Beziehungspsychologie"
+    "reviewTeam": "DopaBrain Redaktion"
   },
   "game": {
     "back": "DopaBrain Startseite"

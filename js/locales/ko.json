@@ -124,7 +124,7 @@
     "faq3Q": "테스트 답변이나 오디오 재생 기록이 서버에 저장되나요?",
     "faq3A": "전혀 저장되지 않습니다. 질문 응답과 웹 오디오 API(Web Audio API)를 통한 주파수 생성은 사용자 브라우저 내부에서 100% 로컬로 작동합니다.",
     "reviewDate": "학술 및 편집 검토: 2026년 11월",
-    "reviewTeam": "DopaBrain 심리음향학 & 관계심리학 연구팀"
+    "reviewTeam": "DopaBrain 편집"
   },
   "game": {
     "back": "DopaBrain 홈"

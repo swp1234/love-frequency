@@ -120,7 +120,7 @@
     "faq3Q": "我的答题记录和音频播放数据会被上传吗？",
     "faq3A": "绝不。音频由浏览器的Web Audio API在本地即时合成，所有逻辑100%在本地运行，绝不上报任何隐私数据。",
     "reviewDate": "学术与编辑审阅：2026年11月",
-    "reviewTeam": "DopaBrain 心理声学与关系心理学研究组"
+    "reviewTeam": "DopaBrain 编辑"
   },
   "game": {
     "back": "DopaBrain 首页"

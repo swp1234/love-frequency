@@ -120,7 +120,7 @@
     "faq3Q": "回答内容や診断データは外部に送信されますか？",
     "faq3A": "一切送信されません。すべての計算およびWeb Audio APIによる周波数の再生はブラウザ内でローカルに完結します。",
     "reviewDate": "監修・編集レビュー: 2026年11月",
-    "reviewTeam": "DopaBrain 音響心理学＆関係心理学研究チーム"
+    "reviewTeam": "DopaBrain 編集"
   },
   "game": {
     "back": "DopaBrain ホーム"
