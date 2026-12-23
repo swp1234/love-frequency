@@ -144,5 +144,165 @@
     "title": "Test de Alta Sensibilidad HSP",
     "desc": "Descubre en 3 minutos cómo influye tu sensibilidad sensorial y emocional.",
     "cta": "Hacer Test HSP →"
+  },
+  "loveText": {
+    "q": [
+      [
+        "¿Cuándo eres más feliz con tu pareja?",
+        "Al sentarnos juntos sin decir nada",
+        "Al consolarla cuando está herida",
+        "Al probar algo nuevo juntos",
+        "Al hablar mirándonos a los ojos"
+      ],
+      [
+        "¿Cuál es tu primera cita ideal?",
+        "Una charla profunda en un café tranquilo",
+        "Un paseo relajante por el parque",
+        "Un restaurante de moda o una tienda pop-up",
+        "Una exposición o un espectáculo"
+      ],
+      [
+        "Cuando tu pareja lo pasa mal, tú...",
+        "Te quedas a su lado en silencio",
+        "La consuelas con palabras cálidas y un abrazo",
+        "Analizas la causa con ella",
+        "Propones algo divertido para animarla"
+      ],
+      [
+        "¿Qué te atrae primero al enamorarte?",
+        "Alguien estable y de confianza",
+        "Alguien cálido y atento",
+        "Alguien libre e independiente",
+        "Alguien misterioso y difícil de descifrar"
+      ],
+      [
+        "Cuando hay un conflicto con tu pareja, tú...",
+        "Te tomas tiempo y lo resuelves con calma",
+        "Pides perdón primero e intentas reconciliarte",
+        "Dices con sinceridad lo que sientes",
+        "Intentas ponerte en su lugar"
+      ],
+      [
+        "¿Qué te gustaría más oír de tu pareja?",
+        "«A tu lado es donde mejor estoy»",
+        "«Conocerte me hizo mejor persona»",
+        "«Contigo puedo con todo»",
+        "«Se me acelera el corazón al verte»"
+      ],
+      [
+        "Si el amor fuera un color, sería...",
+        "Naranja o dorado de atardecer",
+        "Rosa suave",
+        "Morado o azul marino, profundo y misterioso",
+        "Rojo intenso"
+      ],
+      [
+        "Al imaginar vuestro futuro juntos, ves...",
+        "Una vida diaria estable y tranquila",
+        "Crecer y cambiar juntos",
+        "Apoyar los sueños propios de cada uno",
+        "Un vínculo profundo, como el destino"
+      ],
+      [
+        "Cuando escuchas una canción de amor, tú...",
+        "Te relajas y te sientes bien",
+        "Conectas con la letra y a veces lloras",
+        "Te llenas de energía y cantas",
+        "Te inspiras para crear algo"
+      ],
+      [
+        "Para ti, el amor es...",
+        "Un ancla: un refugio que no tiembla",
+        "Un sol cálido que derrite el corazón",
+        "El viento: libre, pero siempre vuelve",
+        "El universo: infinito y misterioso"
+      ]
+    ],
+    "r": [
+      [
+        "174Hz - Frecuencia de la estabilidad",
+        "Amas con firmeza",
+        "Un amor profundo y sereno que no vacila",
+        "Tu amor es profundo y firme como la tierra. Quizá no sea llamativo, pero te quedas en silencio cuando todo se pone difícil. Contigo parece posible superar cualquier tormenta.",
+        "Un corazón que no cambia",
+        "Más fuerza en las crisis",
+        "Demuestra el amor con hechos",
+        "Confianza que crece con el tiempo",
+        "La roca: brilla en las relaciones largas",
+        "Di tu amor en voz alta de vez en cuando. Tu pareja también quiere oírlo."
+      ],
+      [
+        "285Hz - Frecuencia de la sanación",
+        "Amas cuidando",
+        "Un amor que atiende las viejas heridas",
+        "Tu amor es como un sol cálido. Notas cuando alguien sufre y respondes con ternura. A tu lado es más fácil bajar la guardia.",
+        "Mucha empatía y atención",
+        "Percibe pronto las emociones",
+        "Acepta a las personas como son",
+        "Transmite calma",
+        "Quien cuida: compañía dulce en los momentos difíciles",
+        "Al cuidar de los demás puedes olvidarte de ti. Tus emociones también importan."
+      ],
+      [
+        "396Hz - Frecuencia de la libertad",
+        "Amas con libertad",
+        "Un amor como el viento, sin ataduras",
+        "Tu amor es como el viento libre. No intentas poseer a la otra persona y respetas la independencia de ambos. Buscas una relación sin apego excesivo.",
+        "Respeta la libertad del otro",
+        "Mantiene una distancia cómoda",
+        "Comunicación sincera y directa",
+        "Apoya el crecimiento de cada uno",
+        "Espíritu libre: respeta el espacio de ambos",
+        "Tu independencia puede parecer indiferencia. Recuerda mostrar tu interés."
+      ],
+      [
+        "417Hz - Frecuencia del cambio",
+        "Amas creciendo",
+        "Un amor que os hace crecer a los dos",
+        "Tu amor es como una chispa. Juntos descubrís cosas nuevas y sacáis lo mejor del otro. Prefieres una relación que avanza a una que se estanca.",
+        "Crece sin parar con su pareja",
+        "Disfruta de experiencias y retos nuevos",
+        "Inspira cambios en la relación",
+        "Mira hacia delante, no hacia atrás",
+        "Pareja de crecimiento: cumple la lista de sueños en equipo",
+        "Si solo buscas cambios, puedes perderte el presente. Disfruta también de este momento."
+      ],
+      [
+        "528Hz - Frecuencia de los milagros",
+        "Amas como un milagro",
+        "Un amor que parece destino",
+        "A 528Hz se le suele apodar la «frecuencia del amor». Tu amor es profundo y entregado, y conocerte puede parecerle cosa del destino a la otra persona.",
+        "Cree en los encuentros con sentido",
+        "Conmueve con su cariño",
+        "Valora un vínculo emocional profundo",
+        "Da calidez a quienes le rodean",
+        "Amor de destino: se recuerda mucho tiempo",
+        "Soñar con un amor perfecto puede decepcionarte. La imperfección también es amor."
+      ],
+      [
+        "639Hz - Frecuencia de la armonía",
+        "Amas en armonía",
+        "Un amor que conecta a las personas",
+        "Tu amor une a la gente. Tienes talento para convertir las discusiones en comprensión, y a menudo también mejoran las relaciones a tu alrededor.",
+        "Ayuda a hacer las paces",
+        "Se lleva bien con casi todos",
+        "Ve y elogia las virtudes ajenas",
+        "Comparte su cariño con su entorno",
+        "Quien armoniza: pone el buen ambiente en la pareja",
+        "No escondas lo que sientes para mantener la paz. El conflicto es parte de una relación."
+      ],
+      [
+        "741Hz - Frecuencia de la intuición",
+        "Amas con intuición",
+        "Un vínculo que se siente sin palabras",
+        "Tu amor es como un sexto sentido. A menudo captas lo que alguien quiere antes de que lo diga, y buscas una conexión profunda más que superficial.",
+        "Lee las emociones sin palabras",
+        "Sabe elegir el momento",
+        "Atrae con su misterio",
+        "Valora la conexión interior",
+        "Telepatía: habla con una sola mirada",
+        "Fiarte solo de la intuición puede causar malentendidos. Preguntar también es amor."
+      ]
+    ]
   }
 }

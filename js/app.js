@@ -65,6 +65,9 @@ const adOverlay = document.getElementById('ad-overlay');
                 langOptions.forEach(o => o.classList.remove('active'));
                 opt.classList.add('active');
                 langMenu.classList.add('hidden');
+                // Text already on screen came from the old language.
+                if (questionScreen.classList.contains('active')) showQuestion();
+                if (resultData && resultScreen.classList.contains('active')) showResult(true);
             });
         });
     } catch (e) {
@@ -101,8 +104,28 @@ document.getElementById('btn-start').addEventListener('click', () => {
     if (typeof gtag === 'function') gtag('event', 'test_start', { event_category: 'love_frequency', app_name: 'love-frequency' });
 });
 
+// Visitor-facing text comes from the locale files; data.js is the fallback if they fail to load.
+// loveText.q = [question, option 1..4], loveText.r = [name, title, subtitle, description, trait 1..4, love style, tip].
+function loveText() {
+    const text = typeof i18n !== 'undefined' ? i18n.t('loveText') : null;
+    return text && text.q && text.r ? text : null;
+}
+function localQuestion(index) {
+    const q = QUESTIONS[index];
+    const text = loveText()?.q[index];
+    return text ? { text: text[0], options: q.options.map((opt, i) => ({ ...opt, text: text[i + 1] })) } : q;
+}
+function localResult(index) {
+    const r = RESULTS[index];
+    const all = loveText()?.r;
+    if (!all) return r;
+    const text = all[index];
+    const best = RESULTS.findIndex(item => r.bestMatch.startsWith(item.freq + 'Hz'));
+    return { ...r, name: text[0], title: text[1], subtitle: text[2], desc: text[3], traits: text.slice(4, 8), loveStyle: text[8], tip: text[9], bestMatch: all[best][0] };
+}
+
 function showQuestion() {
-    const q = QUESTIONS[currentQ];
+    const q = localQuestion(currentQ);
     const progress = ((currentQ + 1) / QUESTIONS.length) * 100;
     document.getElementById('progress-fill').style.width = progress + '%';
     document.getElementById('progress-text').textContent = `${currentQ + 1} / ${QUESTIONS.length}`;
@@ -190,7 +213,7 @@ function showLoading() {
     }, 400);
 }
 
-function showResult() {
+function showResult(redraw) {
     // Calculate total scores for each frequency
     const totals = [0, 0, 0, 0, 0, 0, 0];
     allScores.forEach(s => {
@@ -204,7 +227,7 @@ function showResult() {
         if (s > maxScore) { maxScore = s; resultIndex = i; }
     });
 
-    resultData = RESULTS[resultIndex];
+    resultData = localResult(resultIndex);
     show(resultScreen);
 
     // Wave animation color
@@ -250,7 +273,7 @@ function showResult() {
     startWaveVisualization();
 
     
-    if (typeof gtag === 'function') gtag('event', 'test_complete', { event_category: 'love_frequency', app_name: 'love-frequency', result_type: `${resultData.freq}hz` });
+    if (!redraw && typeof gtag === 'function') gtag('event', 'test_complete', { event_category: 'love_frequency', app_name: 'love-frequency', result_type: `${resultData.freq}hz` });
 }
 
 function renderSpectrumBars(totals) {
@@ -451,7 +474,8 @@ function displayPremiumContent() {
     // Music recommendation
     let musicHTML = `<div class="detail-section"><h3>${i18n?.t('premium.musicRec') || '🎵 Recommended Music'}</h3><p class="music-rec">${advice.musicRec}</p></div>`;
 
-    premiumCard.innerHTML = compatHTML + routineHTML + dateHTML + musicHTML;
+    // The routine, date and music lists exist in Korean only.
+    premiumCard.innerHTML = compatHTML + (i18n?.getCurrentLanguage() === 'ko' ? routineHTML + dateHTML + musicHTML : '');
     premiumCard.scrollIntoView({ behavior: 'smooth' });
 
     if (typeof gtag === 'function') gtag('event', 'premium_view', { event_category: 'love_frequency' });

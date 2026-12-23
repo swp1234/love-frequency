@@ -144,5 +144,165 @@
     "title": "Test d’Hypersensibilité HSP",
     "desc": "Découvrez en 3 minutes comment votre sensibilité façonne vos réactions.",
     "cta": "Faire le test HSP →"
+  },
+  "loveText": {
+    "q": [
+      [
+        "Quand êtes-vous le plus heureux avec votre partenaire ?",
+        "Assis côte à côte sans un mot",
+        "En réconfortant ses blessures",
+        "En vivant ensemble une nouvelle expérience",
+        "En parlant les yeux dans les yeux"
+      ],
+      [
+        "Quel est votre premier rendez-vous idéal ?",
+        "Une discussion profonde dans un café calme",
+        "Une promenade apaisante au parc",
+        "Un restaurant tendance ou une boutique éphémère",
+        "Une exposition ou un spectacle"
+      ],
+      [
+        "Quand votre partenaire traverse un moment difficile, vous...",
+        "Restez en silence à ses côtés",
+        "Le réconfortez avec des mots doux et un câlin",
+        "Cherchez la cause ensemble",
+        "Proposez une activité pour lui changer les idées"
+      ],
+      [
+        "Qu'est-ce qui vous attire d'abord quand vous tombez amoureux ?",
+        "Quelqu'un de stable et de fiable",
+        "Quelqu'un de chaleureux et d'attentionné",
+        "Quelqu'un de libre et d'indépendant",
+        "Quelqu'un de mystérieux et d'insaisissable"
+      ],
+      [
+        "En cas de conflit avec votre partenaire, vous...",
+        "Prenez le temps d'en parler calmement",
+        "Vous excusez d'abord et cherchez à vous réconcilier",
+        "Dites franchement ce que vous ressentez",
+        "Essayez de vous mettre à sa place"
+      ],
+      [
+        "Qu'aimeriez-vous le plus entendre de votre partenaire ?",
+        "« C'est à tes côtés que je me sens le mieux »",
+        "« Te rencontrer m'a rendu meilleur »",
+        "« Avec toi, je peux tout faire »",
+        "« Mon cœur s'emballe quand je te vois »"
+      ],
+      [
+        "Si l'amour était une couleur, ce serait...",
+        "Un orange ou un doré de coucher de soleil",
+        "Un rose tendre",
+        "Un violet ou un bleu nuit, profond et mystérieux",
+        "Un rouge intense"
+      ],
+      [
+        "Quand vous imaginez votre avenir à deux, vous voyez...",
+        "Un quotidien stable et paisible",
+        "Grandir et changer ensemble",
+        "Soutenir librement les rêves de chacun",
+        "Un lien profond, comme un destin"
+      ],
+      [
+        "Quand vous écoutez une chanson d'amour, vous...",
+        "Vous détendez et vous sentez bien",
+        "Êtes touché par les paroles, parfois aux larmes",
+        "Chantez avec énergie",
+        "Avez envie de créer quelque chose"
+      ],
+      [
+        "Pour vous, l'amour, c'est...",
+        "Une ancre : un refuge qui ne tremble pas",
+        "Un soleil chaud qui fait fondre le cœur",
+        "Le vent : libre, mais qui revient toujours",
+        "L'univers : infini et mystérieux"
+      ]
+    ],
+    "r": [
+      [
+        "174Hz - Fréquence de la stabilité",
+        "Vous aimez avec constance",
+        "Un amour profond et calme qui ne vacille pas",
+        "Votre amour est profond et solide comme la terre. Il n'est peut-être pas spectaculaire, mais vous restez là en silence quand tout est difficile. Avec vous, toute tempête semble surmontable.",
+        "Un cœur qui ne change pas",
+        "Plus de force dans les crises",
+        "Montre son amour par des actes",
+        "Une confiance qui grandit avec le temps",
+        "Le roc : brille dans les longues relations",
+        "Dites parfois votre amour à voix haute. Votre partenaire a aussi envie de l'entendre."
+      ],
+      [
+        "285Hz - Fréquence de la guérison",
+        "Vous aimez en prenant soin",
+        "Un amour qui apaise les vieilles blessures",
+        "Votre amour est comme un soleil chaud. Vous remarquez quand quelqu'un souffre et vous répondez avec douceur. À vos côtés, il est plus facile de baisser la garde.",
+        "Beaucoup d'empathie et d'attention",
+        "Perçoit vite les émotions",
+        "Accepte les gens tels qu'ils sont",
+        "Une présence apaisante",
+        "Âme soignante : un soutien doux dans les moments durs",
+        "En prenant soin des autres, vous pouvez vous oublier. Vos émotions comptent aussi."
+      ],
+      [
+        "396Hz - Fréquence de la liberté",
+        "Vous aimez librement",
+        "Un amour comme le vent, sans attaches",
+        "Votre amour est comme un vent libre. Vous ne cherchez pas à posséder l'autre et vous respectez l'indépendance de chacun. Vous voulez une relation sans dépendance.",
+        "Respecte la liberté de l'autre",
+        "Garde une distance confortable",
+        "Communication franche et directe",
+        "Soutient l'évolution de chacun",
+        "Esprit libre : respecte l'espace de chacun",
+        "Votre indépendance peut passer pour de l'indifférence. Pensez à montrer votre intérêt."
+      ],
+      [
+        "417Hz - Fréquence du changement",
+        "Vous aimez en grandissant",
+        "Un amour qui vous fait grandir à deux",
+        "Votre amour est comme une étincelle. Ensemble, vous découvrez de nouvelles choses et révélez le meilleur de l'autre. Vous préférez une relation qui avance à une relation figée.",
+        "Évolue sans cesse avec son partenaire",
+        "Aime les expériences et les défis",
+        "Inspire le changement dans le couple",
+        "Regarde devant, pas derrière",
+        "Partenaire de croissance : réalise la liste de rêves à deux",
+        "À force de chercher le changement, on peut manquer le présent. Profitez aussi de cet instant."
+      ],
+      [
+        "528Hz - Fréquence des miracles",
+        "Vous aimez comme un miracle",
+        "Un amour qui ressemble au destin",
+        "528Hz est souvent surnommée la « fréquence de l'amour ». Votre amour est profond et entier, et vous rencontrer peut sembler un signe du destin.",
+        "Croit aux rencontres qui ont du sens",
+        "Touche les autres par son affection",
+        "Tient à un lien émotionnel profond",
+        "Réchauffe aussi son entourage",
+        "Amour du destin : on s'en souvient longtemps",
+        "Rêver d'un amour parfait peut décevoir. L'imperfection fait aussi partie de l'amour."
+      ],
+      [
+        "639Hz - Fréquence de l'harmonie",
+        "Vous aimez en harmonie",
+        "Un amour qui relie les gens",
+        "Votre amour rapproche les gens. Vous savez transformer les disputes en compréhension, et les relations autour de vous s'améliorent souvent aussi.",
+        "Aide à se réconcilier",
+        "S'entend avec presque tout le monde",
+        "Voit et souligne les qualités des autres",
+        "Partage son affection autour de soi",
+        "Âme harmonieuse : crée la bonne ambiance du couple",
+        "Ne cachez pas vos émotions pour préserver la paix. Le conflit fait partie d'une relation."
+      ],
+      [
+        "741Hz - Fréquence de l'intuition",
+        "Vous aimez par intuition",
+        "Un lien qui se ressent sans mots",
+        "Votre amour est comme un sixième sens. Vous devinez souvent ce que l'autre veut avant qu'il le dise, et vous cherchez un lien profond plutôt que superficiel.",
+        "Lit les émotions sans mots",
+        "A le sens du bon moment",
+        "Attire par son mystère",
+        "Tient au lien intérieur",
+        "Télépathie : se comprend d'un seul regard",
+        "Ne se fier qu'à l'intuition peut créer des malentendus. Demander, c'est aussi aimer."
+      ]
+    ]
   }
 }

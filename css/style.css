@@ -635,8 +635,8 @@ button,a[href],input[type="button"],input[type="submit"],[role="button"]{min-wid
 /* === THEME TOGGLE === */
 .theme-toggle {
     position: fixed;
-    top: 12px;
-    right: 56px;
+    top: 20px;
+    right: 72px;
     z-index: 1000;
     background: rgba(236,72,153,0.3);
     backdrop-filter: blur(10px);

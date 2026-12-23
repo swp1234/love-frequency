@@ -144,5 +144,165 @@
     "title": "Tes Sensitivitas HSP",
     "desc": "Kenali bagaimana kepekaan sensorik dan emosimu memengaruhi keseharian dalam 3 menit.",
     "cta": "Mulai Tes HSP →"
+  },
+  "loveText": {
+    "q": [
+      [
+        "Kapan Anda paling bahagia bersama pasangan?",
+        "Duduk berdampingan tanpa bicara",
+        "Saat menghiburnya ketika terluka",
+        "Saat mencoba hal baru bersama",
+        "Saat mengobrol sambil saling menatap"
+      ],
+      [
+        "Seperti apa kencan pertama ideal Anda?",
+        "Obrolan mendalam di kafe yang tenang",
+        "Jalan santai di taman",
+        "Restoran populer atau toko pop-up",
+        "Pameran atau pertunjukan"
+      ],
+      [
+        "Saat pasangan sedang kesulitan, Anda...",
+        "Diam menemani di sisinya",
+        "Menghibur dengan kata hangat dan pelukan",
+        "Mencari penyebabnya bersama",
+        "Mengajak melakukan hal yang menyenangkan"
+      ],
+      [
+        "Apa yang pertama kali menarik Anda saat jatuh cinta?",
+        "Orang yang stabil dan bisa dipercaya",
+        "Orang yang hangat dan perhatian",
+        "Orang yang bebas dan mandiri",
+        "Orang yang misterius dan sulit ditebak"
+      ],
+      [
+        "Saat berselisih dengan pasangan, Anda...",
+        "Memberi waktu lalu menyelesaikan dengan tenang",
+        "Meminta maaf dulu dan mengajak berbaikan",
+        "Mengungkapkan perasaan dengan jujur",
+        "Mencoba melihat dari sisinya"
+      ],
+      [
+        "Apa yang paling ingin Anda dengar dari pasangan?",
+        "\"Di sampingmu aku paling nyaman\"",
+        "\"Bertemu denganmu membuatku lebih baik\"",
+        "\"Bersamamu aku bisa melakukan apa saja\"",
+        "\"Jantungku berdebar saat melihatmu\""
+      ],
+      [
+        "Jika cinta adalah warna, warnanya...",
+        "Jingga atau emas matahari terbenam",
+        "Merah muda lembut",
+        "Ungu atau biru tua yang dalam dan misterius",
+        "Merah menyala"
+      ],
+      [
+        "Saat membayangkan masa depan bersama, Anda...",
+        "Melihat keseharian yang stabil dan damai",
+        "Ingin tumbuh dan berubah bersama",
+        "Ingin saling mendukung impian masing-masing",
+        "Ingin ikatan yang dalam seperti takdir"
+      ],
+      [
+        "Saat mendengar lagu cinta, Anda...",
+        "Merasa santai dan senang",
+        "Tersentuh liriknya, kadang sampai menangis",
+        "Bersemangat dan ikut bernyanyi",
+        "Terinspirasi untuk berkarya"
+      ],
+      [
+        "Bagi Anda, cinta adalah...",
+        "Jangkar: tempat berlindung yang tak goyah",
+        "Sinar matahari hangat yang meluluhkan hati",
+        "Angin: bebas, tetapi selalu kembali",
+        "Alam semesta: tak berujung dan misterius"
+      ]
+    ],
+    "r": [
+      [
+        "174Hz - Frekuensi Kestabilan",
+        "Anda mencintai dengan teguh",
+        "Cinta yang dalam dan tenang, tak goyah",
+        "Cinta Anda dalam dan kokoh seperti bumi. Mungkin tidak mencolok, tetapi Anda diam menemani di saat tersulit. Bersama Anda, badai apa pun terasa bisa dilalui.",
+        "Hati yang tidak berubah",
+        "Makin kuat di saat krisis",
+        "Menunjukkan cinta lewat tindakan",
+        "Kepercayaan yang makin dalam",
+        "Si Batu Karang: bersinar dalam hubungan panjang",
+        "Sesekali ucapkan cinta Anda. Pasangan juga ingin mendengarnya."
+      ],
+      [
+        "285Hz - Frekuensi Penyembuhan",
+        "Anda mencintai dengan merawat",
+        "Cinta yang merawat luka lama",
+        "Cinta Anda seperti sinar matahari yang hangat. Anda peka saat seseorang terluka dan menanggapinya dengan lembut. Di dekat Anda, orang lebih mudah membuka diri.",
+        "Empati dan perhatian yang besar",
+        "Cepat menangkap perasaan",
+        "Menerima orang apa adanya",
+        "Membuat orang merasa tenang",
+        "Sang Perawat: pasangan lembut di masa sulit",
+        "Saat merawat orang lain, Anda bisa lupa diri sendiri. Perasaan Anda juga penting."
+      ],
+      [
+        "396Hz - Frekuensi Kebebasan",
+        "Anda mencintai dengan bebas",
+        "Cinta seperti angin, tanpa ikatan",
+        "Cinta Anda seperti angin yang bebas. Anda tidak berusaha memiliki orang lain dan menghargai kemandirian masing-masing. Anda mencari hubungan tanpa ketergantungan.",
+        "Menghargai kebebasan pasangan",
+        "Menjaga jarak yang nyaman",
+        "Komunikasi jujur dan langsung",
+        "Mendukung pertumbuhan masing-masing",
+        "Jiwa Bebas: menghargai ruang satu sama lain",
+        "Kemandirian Anda bisa terlihat seperti tidak peduli. Ingatlah untuk menunjukkan perhatian."
+      ],
+      [
+        "417Hz - Frekuensi Perubahan",
+        "Anda mencintai sambil bertumbuh",
+        "Cinta yang membuat keduanya tumbuh",
+        "Cinta Anda seperti percikan api. Bersama, kalian menemukan hal baru dan memunculkan sisi terbaik satu sama lain. Anda lebih suka hubungan yang terus bergerak.",
+        "Terus tumbuh bersama pasangan",
+        "Menikmati pengalaman dan tantangan baru",
+        "Mendorong perubahan dalam hubungan",
+        "Melihat ke depan, bukan ke belakang",
+        "Rekan Bertumbuh: mewujudkan daftar impian berdua",
+        "Mengejar perubahan bisa membuat Anda melewatkan hari ini. Nikmati juga saat ini."
+      ],
+      [
+        "528Hz - Frekuensi Keajaiban",
+        "Anda mencintai seperti keajaiban",
+        "Cinta yang terasa seperti takdir",
+        "528Hz sering dijuluki \"frekuensi cinta\". Cinta Anda dalam dan sepenuh hati, dan bertemu Anda bisa terasa seperti takdir bagi orang lain.",
+        "Percaya pada pertemuan yang bermakna",
+        "Menyentuh hati dengan kasih sayang",
+        "Menghargai ikatan emosional yang dalam",
+        "Memberi kehangatan bagi sekitar",
+        "Cinta Takdir: dikenang untuk waktu lama",
+        "Memimpikan cinta sempurna bisa mengecewakan. Ketidaksempurnaan juga bagian dari cinta."
+      ],
+      [
+        "639Hz - Frekuensi Harmoni",
+        "Anda mencintai dengan harmonis",
+        "Cinta yang menghubungkan orang",
+        "Cinta Anda mendekatkan orang-orang. Anda pandai mengubah pertengkaran menjadi saling pengertian, dan hubungan di sekitar Anda sering ikut membaik.",
+        "Membantu orang berbaikan",
+        "Akrab dengan hampir semua orang",
+        "Melihat dan memuji kelebihan orang",
+        "Membagikan kasih kepada sekitar",
+        "Sang Penyelaras: pencipta suasana dalam pasangan",
+        "Jangan menyembunyikan perasaan demi damai. Konflik adalah bagian dari hubungan."
+      ],
+      [
+        "741Hz - Frekuensi Intuisi",
+        "Anda mencintai dengan intuisi",
+        "Ikatan yang terasa tanpa kata",
+        "Cinta Anda seperti indra keenam. Anda sering menangkap keinginan seseorang sebelum ia mengatakannya, dan mendambakan hubungan yang dalam.",
+        "Membaca perasaan tanpa kata",
+        "Pandai memilih waktu",
+        "Memikat lewat misteri",
+        "Menghargai hubungan batin",
+        "Telepati: berbicara lewat satu tatapan",
+        "Hanya mengandalkan intuisi bisa menimbulkan salah paham. Bertanya langsung juga cinta."
+      ]
+    ]
   }
 }

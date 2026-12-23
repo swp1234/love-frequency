@@ -144,5 +144,165 @@
     "title": "HSP-Sensibilitätstest",
     "desc": "Entdecke in 3 Minuten, wie sensorische und emotionale Tiefe deinen Alltag prägen.",
     "cta": "HSP-Test starten →"
+  },
+  "loveText": {
+    "q": [
+      [
+        "Wann sind Sie mit Ihrem Partner am glücklichsten?",
+        "Wenn wir wortlos nebeneinander sitzen",
+        "Wenn ich bei Verletzungen Trost spende",
+        "Wenn wir zusammen Neues erleben",
+        "Wenn wir uns beim Reden in die Augen sehen"
+      ],
+      [
+        "Wie sieht Ihr ideales erstes Date aus?",
+        "Ein tiefes Gespräch in einem ruhigen Café",
+        "Ein entspannter Spaziergang im Park",
+        "Ein angesagtes Restaurant oder ein Pop-up-Store",
+        "Eine Ausstellung oder eine Aufführung"
+      ],
+      [
+        "Wenn es Ihrem Partner schlecht geht, ...",
+        "bleibe ich still an seiner Seite",
+        "tröste ich mit warmen Worten und einer Umarmung",
+        "suchen wir gemeinsam nach der Ursache",
+        "schlage ich etwas Schönes zur Ablenkung vor"
+      ],
+      [
+        "Was zieht Sie beim Verlieben zuerst an?",
+        "Jemand Verlässliches und Vertrauenswürdiges",
+        "Jemand Warmherziges und Fürsorgliches",
+        "Jemand Freies und Unabhängiges",
+        "Jemand Geheimnisvolles und schwer Durchschaubares"
+      ],
+      [
+        "Bei einem Streit mit Ihrem Partner ...",
+        "nehme ich mir Zeit und kläre es in Ruhe",
+        "entschuldige ich mich zuerst und suche Versöhnung",
+        "sage ich ehrlich, was ich fühle",
+        "versuche ich, seine Sicht zu verstehen"
+      ],
+      [
+        "Was würden Sie von Ihrem Partner am liebsten hören?",
+        "„Neben dir fühle ich mich am wohlsten“",
+        "„Durch dich bin ich ein besserer Mensch geworden“",
+        "„Mit dir schaffe ich alles“",
+        "„Mein Herz klopft, wenn ich dich sehe“"
+      ],
+      [
+        "Wenn Liebe eine Farbe wäre, dann ...",
+        "warmes Abendrot in Orange oder Gold",
+        "zartes Rosa",
+        "tiefes, geheimnisvolles Lila oder Dunkelblau",
+        "kräftiges Rot"
+      ],
+      [
+        "Wenn Sie an die gemeinsame Zukunft denken, ...",
+        "sehe ich einen stabilen, friedlichen Alltag",
+        "möchte ich zusammen wachsen und mich verändern",
+        "möchte ich die Träume des anderen unterstützen",
+        "wünsche ich mir eine tiefe, schicksalhafte Verbindung"
+      ],
+      [
+        "Wenn Sie ein Liebeslied hören, ...",
+        "entspanne ich mich und fühle mich gut",
+        "berührt mich der Text, manchmal bis zu Tränen",
+        "bekomme ich Energie und singe mit",
+        "bekomme ich Lust, selbst etwas zu schaffen"
+      ],
+      [
+        "Was ist Liebe für Sie?",
+        "Ein Anker: ein Zufluchtsort, der nicht wankt",
+        "Warme Sonne, die das Herz schmelzen lässt",
+        "Der Wind: frei, aber er kehrt immer zurück",
+        "Das Universum: endlos und geheimnisvoll"
+      ]
+    ],
+    "r": [
+      [
+        "174Hz - Frequenz der Stabilität",
+        "Sie lieben beständig",
+        "Eine tiefe, ruhige Liebe, die nicht wankt",
+        "Ihre Liebe ist tief und fest wie die Erde. Sie ist vielleicht nicht auffällig, aber Sie bleiben still da, wenn es am schwersten ist. Mit Ihnen scheint jeder Sturm überstehbar.",
+        "Ein Herz, das treu bleibt",
+        "In Krisen besonders stark",
+        "Zeigt Liebe durch Taten",
+        "Vertrauen, das mit der Zeit wächst",
+        "Der Fels: glänzt in langen Beziehungen",
+        "Sprechen Sie Ihre Liebe ab und zu aus. Ihr Gegenüber möchte sie auch hören."
+      ],
+      [
+        "285Hz - Frequenz der Heilung",
+        "Sie lieben fürsorglich",
+        "Eine Liebe, die alte Wunden pflegt",
+        "Ihre Liebe ist wie warme Sonne. Sie merken, wenn jemand leidet, und reagieren sanft. In Ihrer Nähe fällt es leichter, sich zu öffnen.",
+        "Viel Einfühlungsvermögen",
+        "Erkennt Gefühle schnell",
+        "Nimmt Menschen an, wie sie sind",
+        "Strahlt Ruhe aus",
+        "Heilende Seele: sanfter Halt in schweren Zeiten",
+        "Wer für andere sorgt, vergisst sich leicht selbst. Auch Ihre Gefühle zählen."
+      ],
+      [
+        "396Hz - Frequenz der Freiheit",
+        "Sie lieben frei",
+        "Eine Liebe wie der Wind, ohne Fesseln",
+        "Ihre Liebe ist wie ein freier Wind. Sie wollen den anderen nicht besitzen und achten die Eigenständigkeit beider. Sie suchen eine Beziehung ohne Klammern.",
+        "Achtet die Freiheit des anderen",
+        "Hält einen angenehmen Abstand",
+        "Ehrliche, direkte Kommunikation",
+        "Unterstützt das Wachstum beider",
+        "Freigeist: achtet den Raum des anderen",
+        "Ihre Unabhängigkeit kann gleichgültig wirken. Zeigen Sie auch Ihr Interesse."
+      ],
+      [
+        "417Hz - Frequenz des Wandels",
+        "Sie lieben im Wachsen",
+        "Eine Liebe, an der beide wachsen",
+        "Ihre Liebe ist wie ein Funke. Gemeinsam entdecken Sie Neues und bringen das Beste ineinander hervor. Sie mögen Beziehungen, die sich bewegen, lieber als Stillstand.",
+        "Wächst ständig mit dem Partner",
+        "Mag neue Erlebnisse und Herausforderungen",
+        "Regt Veränderung in der Beziehung an",
+        "Blickt nach vorn, nicht zurück",
+        "Wachstumspartner: erfüllt die Wunschliste zu zweit",
+        "Wer nur Veränderung sucht, verpasst leicht das Jetzt. Genießen Sie auch diesen Moment."
+      ],
+      [
+        "528Hz - Frequenz der Wunder",
+        "Sie lieben wie ein Wunder",
+        "Eine Liebe, die sich wie Schicksal anfühlt",
+        "528Hz trägt oft den Spitznamen „Liebesfrequenz“. Ihre Liebe ist tief und von ganzem Herzen, und die Begegnung mit Ihnen kann sich wie Schicksal anfühlen.",
+        "Glaubt an bedeutsame Begegnungen",
+        "Berührt andere mit Zuneigung",
+        "Schätzt tiefe emotionale Nähe",
+        "Schenkt auch dem Umfeld Wärme",
+        "Schicksalsliebe: bleibt lange in Erinnerung",
+        "Der Traum von perfekter Liebe kann enttäuschen. Auch das Unvollkommene gehört zur Liebe."
+      ],
+      [
+        "639Hz - Frequenz der Harmonie",
+        "Sie lieben harmonisch",
+        "Eine Liebe, die Menschen verbindet",
+        "Ihre Liebe bringt Menschen zusammen. Sie verwandeln Streit in Verständnis, und oft werden auch die Beziehungen um Sie herum besser.",
+        "Hilft bei der Versöhnung",
+        "Kommt mit fast allen gut aus",
+        "Sieht und lobt die Stärken anderer",
+        "Teilt Zuneigung mit dem Umfeld",
+        "Harmoniemensch: sorgt im Paar für gute Stimmung",
+        "Verbergen Sie Ihre Gefühle nicht für den Frieden. Konflikte gehören zur Beziehung."
+      ],
+      [
+        "741Hz - Frequenz der Intuition",
+        "Sie lieben intuitiv",
+        "Eine Verbindung, die ohne Worte spürbar ist",
+        "Ihre Liebe ist wie ein sechster Sinn. Sie spüren oft, was jemand möchte, bevor er es sagt, und suchen eher eine tiefe als eine oberflächliche Verbindung.",
+        "Erkennt Gefühle ohne Worte",
+        "Hat ein gutes Gespür für den Moment",
+        "Zieht mit Geheimnis an",
+        "Schätzt die innere Verbindung",
+        "Telepathie: versteht sich mit einem Blick",
+        "Nur auf Intuition zu setzen, kann zu Missverständnissen führen. Nachfragen ist auch Liebe."
+      ]
+    ]
   }
 }

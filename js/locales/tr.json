@@ -144,5 +144,165 @@
     "title": "HSP Hassasiyet Testi",
     "desc": "Duyusal ve duygusal hassasiyetinin günlük tepkilerini nasıl şekillendirdiğini keşfet.",
     "cta": "HSP Testini Başlat →"
+  },
+  "loveText": {
+    "q": [
+      [
+        "Partnerinizle en mutlu olduğunuz an hangisi?",
+        "Hiç konuşmadan yan yana otururken",
+        "Üzgün olduğunda onu teselli ederken",
+        "Birlikte yeni bir şey denerken",
+        "Göz göze konuşurken"
+      ],
+      [
+        "İdeal ilk buluşmanız nasıl olur?",
+        "Sakin bir kafede derin bir sohbet",
+        "Parkta rahatlatıcı bir yürüyüş",
+        "Popüler bir restoran veya pop-up mağaza",
+        "Sergi ya da gösteri"
+      ],
+      [
+        "Partneriniz zor bir dönemdeyken siz...",
+        "Sessizce yanında olursunuz",
+        "Sıcak sözlerle teselli edip sarılırsınız",
+        "Nedenini birlikte ararsınız",
+        "Moral verecek bir etkinlik önerirsiniz"
+      ],
+      [
+        "Âşık olurken sizi ilk ne çeker?",
+        "Güven veren, istikrarlı biri",
+        "Sıcak ve düşünceli biri",
+        "Özgür ve bağımsız biri",
+        "Gizemli, çözülmesi zor biri"
+      ],
+      [
+        "Partnerinizle anlaşmazlık yaşadığınızda...",
+        "Zaman tanıyıp sakince çözersiniz",
+        "Önce özür diler, barışmaya çalışırsınız",
+        "Duygunuzu dürüstçe söylersiniz",
+        "Onun açısından bakmaya çalışırsınız"
+      ],
+      [
+        "Partnerinizden en çok ne duymak istersiniz?",
+        "\"En rahat yer senin yanın\"",
+        "\"Seninle tanışmak beni daha iyi biri yaptı\"",
+        "\"Seninle her şeyi yapabilirim\"",
+        "\"Seni görünce kalbim hızlanıyor\""
+      ],
+      [
+        "Aşk bir renk olsaydı...",
+        "Sıcak gün batımı turuncusu veya altın",
+        "Yumuşak pembe",
+        "Derin, gizemli mor veya lacivert",
+        "Yoğun kırmızı"
+      ],
+      [
+        "Birlikte geleceğinizi düşününce...",
+        "İstikrarlı ve huzurlu bir gündelik hayat görürsünüz",
+        "Birlikte büyüyüp değişmek istersiniz",
+        "Birbirinizin hayallerini desteklemek istersiniz",
+        "Kader gibi derin bir bağ istersiniz"
+      ],
+      [
+        "Bir aşk şarkısı duyunca...",
+        "Rahatlar ve iyi hissedersiniz",
+        "Sözlerden etkilenir, bazen ağlarsınız",
+        "Enerji dolar, eşlik edersiniz",
+        "İlham alıp bir şey üretmek istersiniz"
+      ],
+      [
+        "Sizce aşk nedir?",
+        "Çapa: sarsılmayan bir sığınak",
+        "Kalbi eriten sıcak güneş ışığı",
+        "Rüzgâr: özgür ama hep geri dönen",
+        "Evren: sonsuz ve gizemli"
+      ]
+    ],
+    "r": [
+      [
+        "174Hz - Denge Frekansı",
+        "Sağlam seviyorsunuz",
+        "Sarsılmayan, derin ve sakin bir aşk",
+        "Aşkınız toprak gibi derin ve sağlam. Gösterişli olmayabilir ama en zor anlarda sessizce yanında olan sizsiniz. Sizinle her fırtına atlatılabilir gibi gelir.",
+        "Değişmeyen bir kalp",
+        "Zor anlarda daha güçlü",
+        "Sevgisini davranışla gösterir",
+        "Zamanla derinleşen güven",
+        "Kaya: uzun ilişkilerde parlar",
+        "Sevginizi bazen sözle de ifade edin. Partneriniz bunu duymak da ister."
+      ],
+      [
+        "285Hz - Şifa Frekansı",
+        "İyileştirerek seviyorsunuz",
+        "Eski yaralara da özen gösteren bir aşk",
+        "Aşkınız sıcak güneş ışığı gibi. Birinin üzüldüğünü fark eder ve nazikçe karşılık verirsiniz. Yanınızda insanlar daha kolay açılır.",
+        "Güçlü empati ve özen",
+        "Duyguları çabuk fark eder",
+        "İnsanları olduğu gibi kabul eder",
+        "Yanında huzur bulunur",
+        "Şifacı: zor zamanlarda nazik bir partner",
+        "Başkalarına bakarken kendinizi unutabilirsiniz. Sizin duygularınız da önemli."
+      ],
+      [
+        "396Hz - Özgürlük Frekansı",
+        "Özgürce seviyorsunuz",
+        "Rüzgâr gibi, bağsız bir aşk",
+        "Aşkınız özgür bir rüzgâr gibi. Karşınızdakine sahip olmaya çalışmaz, iki tarafın bağımsızlığına saygı duyarsınız. Bağımlılık olmayan bir ilişki ararsınız.",
+        "Partnerinin özgürlüğüne saygı",
+        "Rahat bir mesafe korur",
+        "Dürüst ve doğrudan iletişim",
+        "İki tarafın gelişimini destekler",
+        "Özgür Ruh: birbirinin alanına saygı duyar",
+        "Bağımsızlığınız ilgisizlik gibi görünebilir. İlginizi göstermeyi unutmayın."
+      ],
+      [
+        "417Hz - Değişim Frekansı",
+        "Büyüyerek seviyorsunuz",
+        "İkinizi de geliştiren bir aşk",
+        "Aşkınız bir kıvılcım gibi. Birlikte yeni şeyler keşfeder, birbirinizin en iyi yanını ortaya çıkarırsınız. Duran bir ilişki yerine ilerleyen bir ilişkiyi seversiniz.",
+        "Partneriyle sürekli gelişir",
+        "Yeni deneyim ve zorlukları sever",
+        "İlişkide değişime ilham verir",
+        "Geriye değil ileriye bakar",
+        "Gelişim Ortağı: hayal listesini birlikte tamamlar",
+        "Hep değişim peşinde koşmak bugünü kaçırtabilir. Bu anın da tadını çıkarın."
+      ],
+      [
+        "528Hz - Mucize Frekansı",
+        "Mucize gibi seviyorsunuz",
+        "Kader gibi hissettiren bir aşk",
+        "528Hz çoğu zaman \"aşk frekansı\" lakabıyla anılır. Aşkınız derin ve içten; sizinle tanışmak karşınızdakine kader gibi gelebilir.",
+        "Anlamlı karşılaşmalara inanır",
+        "Sevgisiyle insanlara dokunur",
+        "Derin duygusal bağa değer verir",
+        "Çevresine de sıcaklık katar",
+        "Kader Aşkı: uzun süre hatırlanır",
+        "Kusursuz aşk hayali hayal kırıklığı yaratabilir. Kusurlar da aşkın parçasıdır."
+      ],
+      [
+        "639Hz - Uyum Frekansı",
+        "Uyum içinde seviyorsunuz",
+        "İnsanları birbirine bağlayan bir aşk",
+        "Aşkınız insanları yakınlaştırır. Tartışmaları anlayışa çevirmekte yeteneklisiniz ve çevrenizdeki ilişkiler de çoğu zaman düzelir.",
+        "Barışmaya yardımcı olur",
+        "Neredeyse herkesle iyi geçinir",
+        "Başkalarının güçlü yanını görür ve över",
+        "Sevgisini çevresiyle paylaşır",
+        "Uyum Ustası: çiftin neşe kaynağı",
+        "Huzur için duygularınızı saklamayın. Anlaşmazlık da ilişkinin parçasıdır."
+      ],
+      [
+        "741Hz - Sezgi Frekansı",
+        "Sezgiyle seviyorsunuz",
+        "Sözsüz hissedilen bir bağ",
+        "Aşkınız altıncı his gibi. Karşınızdakinin ne istediğini çoğu zaman o söylemeden anlar, yüzeysel değil derin bir bağ ararsınız.",
+        "Duyguları sözsüz okur",
+        "Zamanlaması iyidir",
+        "Gizemiyle çeker",
+        "İçsel bağa değer verir",
+        "Telepati: tek bakışla anlaşır",
+        "Yalnızca sezgiye güvenmek yanlış anlamalara yol açabilir. Doğrudan sormak da sevgidir."
+      ]
+    ]
   }
 }
